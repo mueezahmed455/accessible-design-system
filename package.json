@@ -1,0 +1,20 @@
+{
+  "name": "accessible-design-system",
+  "version": "0.1.0",
+  "description": "Zero-dependency design tokens, exact WCAG 2.1 contrast auditing, CSS custom-property emission, ARIA keyboard state machines, and accessible HTML snippet builders.",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./contrast": "./src/contrast.ts",
+    "./tokens": "./src/tokens.ts",
+    "./a11y": "./src/a11y.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.ts"
+  }
+}
