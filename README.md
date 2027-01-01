@@ -1,5 +1,7 @@
 # accessible-design-system
 
+[![CI](https://github.com/mueezahmed455/accessible-design-system/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/accessible-design-system/actions/workflows/ci.yml)
+
 Zero-dependency design tokens, exact WCAG 2.1 contrast auditing, CSS custom-property emission, ARIA keyboard navigation state machines, and accessible HTML snippet builders.
 
 ## Scope
